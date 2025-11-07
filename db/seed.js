@@ -1,5 +1,8 @@
 import db from "#db/client";
 
+import { createFile } from "#db/queries/files";
+import { createFolder } from "#db/queries/folders";
+
 await db.connect();
 await seed();
 await db.end();
